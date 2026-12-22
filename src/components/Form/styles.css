@@ -1,0 +1,24 @@
+/* Form Styles */
+.file-base-wrapper input[type="file"] {
+  font-size: 0.8rem;
+  color: #64748b;
+  cursor: pointer;
+  max-width: 100%;
+}
+
+.file-base-wrapper input[type="file"]::file-selector-button {
+  background: linear-gradient(135deg, #6366f1 0%, #4f46e5 100%);
+  color: white;
+  border: none;
+  padding: 6px 14px;
+  border-radius: 8px;
+  font-weight: 600;
+  font-size: 0.8rem;
+  cursor: pointer;
+  margin-right: 10px;
+  transition: all 0.2s ease;
+}
+
+.file-base-wrapper input[type="file"]::file-selector-button:hover {
+  background: linear-gradient(135deg, #4f46e5 0%, #4338ca 100%);
+}
